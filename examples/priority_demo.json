@@ -1,0 +1,13 @@
+{
+  "companies": [
+    {"company_id": "FI-VAISALA", "status": "partial"},
+    {"company_id": "US-DEMO-A", "status": "uncharacterized"},
+    {"company_id": "US-DEMO-B", "status": "uncharacterized"},
+    {"company_id": "US-DEMO-C", "status": "published"}
+  ],
+  "preferences": [
+    {"company_id": "FI-VAISALA", "topic": "balanced", "mode": "preferred", "include_refresh": true},
+    {"company_id": "FI-VAISALA", "topic": "normative", "mode": "exclusive", "include_refresh": true},
+    {"company_id": "US-DEMO-B", "topic": "affinity", "mode": "preferred", "include_refresh": false}
+  ]
+}

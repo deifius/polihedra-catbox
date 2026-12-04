@@ -1,0 +1,66 @@
+cat:
+  name: Cybernetic Coherence Atlas
+  previous_name: Polyhedra
+  version: 0.8.4
+  description: Source-linked organizational cybernetics and consenting Catnap computation
+  license: BSD-3-Clause
+  entrypoint: python -m polyhedra.worker --consent
+  workload: public-data-analysis
+consent:
+  explicit_opt_in: true
+  default_compute_off: true
+  public_sources_only: true
+  no_personal_data: true
+  no_unreviewed_accusations: true
+  organization_selection: contributor_choice
+  research_focus_selection: contributor_choice
+  browser_preference_does_not_start_compute: true
+  browser_worker_local_only: true
+  browser_results_only_submitted_with_separate_opt_in: true
+  browser_submissions_always_unreviewed: true
+  shared_tasks_require_explicit_submission_opt_in: true
+  proposed_evidence_private_until_reviewed_and_published: true
+  revoke_stops_local_compute: true
+resources:
+  cpu_max_percent: 40   # Native worker target; NOT enforced by browser prototype
+  memory_max_mb: 2048
+  gpu: optional
+  nice: 19              # Lowest Linux scheduler priority available; Nice+ intended
+  max_runtime_minutes: 30
+network:
+  default: false
+  allowlist:
+    - data.sec.gov
+    - www.sec.gov
+    - api.gleif.org
+outputs:
+  - company_profile.json
+  - affinity_edges.json
+  - evidence_manifest.json
+  - versioned_public_archive
+publication:
+  immutable_versions: true
+  operator_reviewed_publication_gate: true
+  no_auto_publication_from_catnap: true
+  human_review_required_for_adverse_findings: true
+  missing_evidence: unknown
+  scores_unavailable_until_evidence_reviewed: true
+provenance:
+  protocol: PPIP
+  append_only_events_required: true
+  signed_events_required_for_production: true
+  independent_witness_required_for_production: true
+  local_hash_chain_is_only_a_development_adapter: true
+  corrections_as_linked_events: true
+  no_unaccountable_compensation: true
+ui:
+  default_view: gibson_city
+  default_dataset: clearly_labeled_synthetic
+  available_layouts: [semantic, geographic, relational]
+  real_evidence_does_not_infer_missing_geocodes_or_behaviors: true
+  shared_single_instance_archive: true
+  frontend_refresh_seconds: 10
+  per_browser_view_preferences: true
+  cockpit_instruments_collapsible: true
+  investigation_dock_default_minimized: true
+  browser_explore_mode: true

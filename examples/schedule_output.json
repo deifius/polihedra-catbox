@@ -1,0 +1,22 @@
+[
+  {
+    "company_id": "FI-VAISALA",
+    "lane": "requested",
+    "requests": 2
+  },
+  {
+    "company_id": "US-DEMO-B",
+    "lane": "requested",
+    "requests": 1
+  },
+  {
+    "company_id": "US-DEMO-A",
+    "lane": "first_pass",
+    "requests": 0
+  },
+  {
+    "company_id": "US-DEMO-C",
+    "lane": "refresh",
+    "requests": 0
+  }
+]

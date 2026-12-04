@@ -1,0 +1,7 @@
+{
+  "company_id": "DEMO-COMPANY",
+  "propositions": [
+    {"text": "The company commits to product safety.", "modality": "obligation", "source_url": "https://example.org/sample-charter", "source_status": "synthetic_example"},
+    {"text": "The company aims to improve measurement accuracy.", "modality": "aspiration", "source_url": "https://example.org/sample-strategy", "source_status": "synthetic_example"}
+  ]
+}

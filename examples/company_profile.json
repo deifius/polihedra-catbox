@@ -1,0 +1,14 @@
+{
+  "company_id": "DEMO-COMPANY",
+  "normative_proposition_count": 2,
+  "modalities": {
+    "aspiration": 1,
+    "obligation": 1
+  },
+  "geometry_status": "not_computed",
+  "hypocrisy": null,
+  "corruption": null,
+  "capture": null,
+  "evidence_status": "declarations_only",
+  "schema_version": "0.1"
+}

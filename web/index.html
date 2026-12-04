@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07121d">
+  <title>Cybernetic Coherence Atlas · PoliC@home</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <div id="shell">
+    <header class="topbar">
+      <div class="brand"><div class="brandmark" aria-hidden="true">◈</div><div><div class="eyebrow">POLIC@HOME / CATBOX 008.4</div><strong>CYBERNETIC <span>COHERENCE</span> ATLAS</strong></div></div>
+      <nav class="topnav" aria-label="Primary"><button type="button" class="active" data-view="city">GIBSON CITY</button><button type="button" data-view="archive">PUBLIC ARCHIVE</button><button type="button" data-view="commons">CATNAP COMMONS</button><button type="button" data-view="review">OPERATOR DESK</button><button type="button" data-view="account">MY ATLAS / OPERATIONS</button><button type="button" data-view="method">METHODOLOGY</button></nav>
+      <div class="header-status"><span class="live-dot"></span><span id="databaseStatus">SHARED ARCHIVE</span><span class="sep">/</span><span>v0.8.4</span></div>
+    </header>
+    <main>
+      <div class="shared-state" aria-live="polite"><span><span class="live-dot"></span> <strong>SHARED GIBSON COMMONS</strong> · every visitor sees the same hosted archive</span><span id="syncStatus">CONNECTING TO SHARED ARCHIVE</span><span id="researchStatus">RESEARCH STATUS LOADING</span><span>YOUR LAYOUT &amp; AXES STAY IN THIS BROWSER</span></div>
+      <section id="cityView" class="view active" aria-label="Gibson City visualization">
+        <div class="scene-wrap">
+          <canvas id="scene" aria-label="Interactive three-dimensional city representing organizations. One-finger drag orbits the touched or selected skyscraper; two fingers track in both directions and pinch around the fingers’ midpoint; double-click a facade to enhance; click a polyhedron for an axis-aware model HUD. Mouse right/middle/Shift-drag pans; wheel zooms at cursor."></canvas>
+          <div class="scene-vignette" aria-hidden="true"></div>
+          <div id="enhanceLayer" class="enhance-layer" aria-label="Enhanced skyscraper windows"></div>
+          <div id="geometryHud" class="geometry-hud" role="region" aria-label="Polyhedron geometry inspector" hidden>
+            <div class="geometry-hud-head"><span>◇ GEOMETRIC CHRONICLE / INSPECT SHAPE</span><button id="geometryHudClose" type="button" aria-label="Close geometric inspector">×</button></div>
+            <strong id="geometryHudName">SELECT A POLYHEDRON</strong>
+            <p id="geometryHudStatus" class="geometry-model-status">No geometric model selected.</p>
+            <div class="geometry-hud-subhead">LOOK ALONG A MATHEMATICAL AXIS</div>
+            <div id="geometryAxisButtons" class="geometry-axis-buttons" role="group" aria-label="Geometry camera direction">
+              <button type="button" data-geo-view="free" class="active">FREE</button>
+              <button type="button" data-geo-view="x">X</button><button type="button" data-geo-view="y">Y</button><button type="button" data-geo-view="z">Z</button>
+              <button type="button" data-geo-view="xy">XY</button><button type="button" data-geo-view="xz">XZ</button><button type="button" data-geo-view="yz">YZ</button>
+            </div>
+            <label class="geometry-hud-subhead" for="geometryModelTier">MODEL / EVIDENCE TIER</label>
+            <select id="geometryModelTier"></select>
+            <label class="geometry-hud-subhead" for="geometryAlpha">HULL TRANSPARENCY <span id="geometryAlphaValue">30%</span></label>
+            <input type="range" id="geometryAlpha" min="8" max="80" value="30" step="2">
+            <div id="geometryHudAxes" class="geometry-hud-axes"></div>
+            <div class="geometry-hud-actions"><button id="geometryAnalyze" type="button">◈ ENHANCE MODEL 2-D</button><button id="geometryTower" type="button">RETURN TO TOWER</button></div>
+            <p class="geometry-hud-note">Axes are lexical projection coordinates, not ethical or behavioral scores. Publisher reports remain unverified.</p>
+          </div>
+          <div class="scene-topline">
+            <div class="mode-switch" role="group" aria-label="Dataset"><button id="demoMode" class="active">SYNTHETIC CITY</button><button id="realMode">SOURCE-BACKED</button></div>
+            <div id="sceneBadge" class="scene-badge">SIMULATED / NO REAL-WORLD ASSESSMENTS</div>
+          </div>
+          <div class="city-toolbar" aria-label="Gibson workspace">
+            <button id="exploreMode" type="button" aria-pressed="false" title="Hide instruments for an unobstructed city (shortcut G)">◇ EXPLORE</button>
+            <button id="restoreWorkspace" type="button" hidden>RESTORE INSTRUMENTS</button>
+          </div>
+          <button id="investigateDock" type="button" aria-controls="investigateWidget" aria-expanded="false">
+            <span class="dock-icon" aria-hidden="true">⌕</span><strong>INVESTIGATE</strong><span id="investigateDockStatus" class="dock-status">FIND · NOMINATE · CONTRIBUTE</span><span aria-hidden="true">⌃</span>
+          </button>
+          <div class="scene-investigate is-docked" id="investigateWidget" role="region" aria-label="Investigate an organization" aria-hidden="true">
+            <div class="panel-heading"><span>INVESTIGATE AN ORGANIZATION</span>
+              <div class="panel-actions">
+                <button id="pinInvestigate" type="button" class="icon-button panel-tool" aria-pressed="false" title="Pin this panel open" aria-label="Pin investigation panel">♧</button>
+                <button id="toggleInvestigate" type="button" class="icon-button panel-tool" aria-expanded="true" aria-controls="investigateBody" title="Minimize investigation to the dock" aria-label="Minimize investigation">−</button>
+              </div>
+            </div>
+            <div id="investigateBody">
+              <p class="muted small investigate-intro">Find existing organizations before nominating; direct research priorities or contribute a source without leaving the skyline.</p>
+              <div class="investigate-stepbar" role="tablist" aria-label="Investigation steps">
+                <button class="active" type="button" data-investigate-step="find" role="tab" aria-selected="true">01 / FIND</button>
+                <button type="button" data-investigate-step="direct" role="tab" aria-selected="false">02 / DIRECT</button>
+                <button type="button" data-investigate-step="contribute" role="tab" aria-selected="false">03 / CONTRIBUTE</button>
+              </div>
+              <div class="investigate-step active" data-step-panel="find" role="tabpanel">
+                <label for="investigateQuery">NAME, TICKER, OR WEBSITE</label>
+                <div class="search-row"><input id="investigateQuery" maxlength="180" placeholder="Company, ticker, or website"><button id="investigateSearchBtn" type="button">FIND</button></div>
+                <div id="investigateMessage" class="message small" role="status">Search the shared archive to avoid duplicate skyscrapers.</div>
+                <div id="investigateResults" class="investigate-results"></div>
+                <details id="investigateNomination" class="nomination-details">
+                  <summary>NOMINATE A NEW ORGANIZATION</summary>
+                  <p class="muted small">Creates a shared construction site; identity must be checked and sources reviewed before publication.</p>
+                  <div class="fields"><div><label for="investNomName">LEGAL NAME</label><input id="investNomName" maxlength="100" placeholder="Organization name"></div><div><label for="investNomTicker">TICKER (OPTIONAL)</label><input id="investNomTicker" maxlength="20"></div></div>
+                  <label for="investNomCountry">JURISDICTION (OPTIONAL)</label><input id="investNomCountry" maxlength="60" placeholder="Finland, USA, etc.">
+                  <button id="investigateNominate" type="button" class="primary-btn">CREATE CONSTRUCTION SITE</button>
+                  <div id="investigateNominationMessage" class="message small" role="status"></div>
+                </details>
+              </div>
+              <div class="investigate-step" data-step-panel="direct" role="tabpanel" hidden>
+                <div class="investigate-step-note">Choose a research focus, then start a real server-side source acquisition. Catnap is optional and separate.</div>
+                <div id="investigateTarget" class="investigate-target" aria-live="polite">Find or select an organization to begin.</div>
+                <div class="fields compact-fields">
+                  <div><label for="investigateFocus">RESEARCH FOCUS</label><select id="investigateFocus"><option value="all">Whole organization</option><option value="climate">Climate &amp; environment</option><option value="people">People &amp; labor</option><option value="governance">Governance &amp; integrity</option><option value="customer">Customer obligations</option><option value="innovation">Innovation</option><option value="finance">Finance &amp; allocation</option><option value="quality">Product quality</option></select></div>
+                  <div><label for="investigatePriority">PRIORITY</label><select id="investigatePriority"><option value="1">1 / LOW</option><option value="2">2</option><option value="3" selected>3 / NORMAL</option><option value="4">4</option><option value="5">5 / HIGH</option></select></div>
+                </div>
+                <div class="buttonbar compact-buttonbar"><button id="investigateOpenSelected" type="button">FOCUS IN CITY</button><button id="investigatePrioritize" type="button">BOOST PRIORITY</button><button id="investigateCatnap" type="button">PREPARE CATNAP</button></div>
+                <div class="acquisition-cta">
+                  <div class="eyebrow">SERVER-SIDE SOURCE DISCOVERY</div>
+                  <p class="muted small">This can run after you close the tab. The coordinator checks SEC company matches and an optional approved HTTPS public source. Retrieved excerpts await operator review.</p>
+                  <label for="acquisitionSeedUrl">OFFICIAL PUBLIC SOURCE (OPTIONAL)</label>
+                  <input id="acquisitionSeedUrl" type="url" maxlength="1500" placeholder="https://www.example.org/about/mission">
+                  <div class="buttonbar compact-buttonbar"><button id="investigateAcquire" type="button" class="primary-btn">START RESEARCH ACQUISITION</button><button id="investigateRefreshAcquisition" type="button">REFRESH STATUS</button></div>
+                  <div id="acquisitionMessage" class="message small" role="status">No acquisition requested. Catnap is not required.</div>
+                  <div id="acquisitionProgress" class="acquisition-progress" aria-live="polite"></div>
+                  <div id="investigateCoverage" class="research-coverage muted small">Coverage diagnostics appear after selecting an organization.</div>
+                  <div class="eyebrow" style="margin-top:14px">INDEPENDENT REPORTING / OBSERVED ACTIONS</div>
+                  <p class="muted small">News discovery is automatic for nominated organizations when enabled. GDELT supplies leads, while original publisher passages are shown as reported claims, not verified actions.</p>
+                  <div class="buttonbar compact-buttonbar"><button id="investigateObserved" type="button">DISCOVER REPORTED ACTIONS</button><button id="investigateRefreshObserved" type="button">REFRESH REPORTS</button></div>
+                  <div id="observedProgress" class="acquisition-progress" aria-live="polite"></div>
+                </div>
+              </div>
+              <div class="investigate-step" data-step-panel="contribute" role="tabpanel" hidden>
+                <div class="investigate-step-note">Supply an independently checkable public statement. Submission is private and unreviewed until an operator approves publication.</div>
+                <div class="fields"><div><label for="investigateDomain">EVIDENCE DOMAIN</label><select id="investigateDomain"><option>Environment</option><option>Governance</option><option>People</option><option>Integrity</option><option>Customer</option><option>Innovation</option><option>Growth</option><option>Quality</option><option>Society</option></select></div><div><label for="investigateModality">TYPE</label><select id="investigateModality"><option value="value">Value / principle</option><option value="commitment">Commitment</option><option value="target">Target</option><option value="strategy">Strategy</option><option value="aspiration">Aspiration</option><option value="obligation">Obligation</option><option value="prohibition">Prohibition</option></select></div></div>
+                <label for="investigateText">PUBLIC-SOURCE PROPOSITION</label><textarea id="investigateText" rows="4" maxlength="1800" placeholder="One source-supported paraphrase, at least 20 characters"></textarea>
+                <label for="investigateUrl">ORIGINAL HTTPS SOURCE</label><input id="investigateUrl" maxlength="1500" type="url" placeholder="https://...">
+                <button id="investigateSeedEvidence" type="button" class="primary-btn">SEND SOURCE TO REVIEW</button>
+                <div id="investigateSeedMessage" class="message small" role="status"></div>
+                <button id="investigateContributeCatnap" type="button">CONTRIBUTE COMPUTE VIA CATNAP →</button>
+              </div>
+            </div>
+          </div>
+          <div class="scene-left" id="spatialPanel">
+            <div class="panel-heading"><span class="spatial-heading">SPATIAL CONTROLS</span><button id="toggleSpatial" type="button" class="icon-button panel-tool" title="Collapse spatial controls" aria-label="Collapse spatial controls" aria-expanded="true">‹</button></div>
+            <div id="spatialBody" class="spatial-body">
+            <label for="layout">CITY TOPOLOGY</label>
+            <select id="layout"><option value="semantic">Semantic</option><option value="geographic">Geographic</option><option value="relational">Relational</option></select>
+            <div id="layoutHelp" class="muted small">Fictional semantic similarity organizes the demonstration city.</div>
+            <label for="heightMode">BUILDING HEIGHT</label>
+            <select id="heightMode"><option value="equal">Equal height (neutral)</option><option value="evidence" selected>Research growth (saturating)</option></select>
+            <p class="muted small">Animated research growth counts distinct substantive sources, passages and reviewed evidence, with diminishing returns. Height is not organizational size, ethics or influence.</p>
+            <div class="panel-heading secondary-heading">ORGANIZATION VISIBILITY <span id="orgVisibleCount" class="small-index">0 / 0</span></div>
+            <details id="orgVisibility" class="visibility-menu">
+              <summary id="orgVisibilitySummary">CHOOSE STRUCTURES TO DISPLAY</summary>
+              <div class="visibility-content">
+                <label for="orgFilter">FIND AN ORGANIZATION</label>
+                <input id="orgFilter" type="search" placeholder="Name or ticker…" autocomplete="off">
+                <div class="visibility-actions">
+                  <button id="orgShowAll" type="button">ALL</button>
+                  <button id="orgHideAll" type="button">NONE</button>
+                  <button id="orgOnlySelected" type="button">SOLO SELECTED</button>
+                </div>
+                <div id="orgVisibilityMessage" class="muted small" role="status">Visibility affects this browser only.</div>
+                <div id="orgList" class="visibility-list" role="group" aria-label="Organizations visible in city"></div>
+              </div>
+            </details>
+            <div class="panel-heading secondary-heading">AXIS MAPPING <span class="info-dot" title="The synthetic city responds to selected dimensions. Source-backed lexical points use their own SVD axes.">?</span></div>
+            <div class="axis-group"><label for="axisX">X</label><select id="axisX"></select></div>
+            <div class="axis-group"><label for="axisY">Y</label><select id="axisY"></select></div>
+            <div class="axis-group"><label for="axisZ">Z</label><select id="axisZ"></select></div>
+            <div class="panel-heading secondary-heading">DISPLAY LAYERS</div>
+            <label for="nameLabels">ORGANIZATION NAMES</label>
+            <select id="nameLabels"><option value="hover" selected>Hover / selected only</option><option value="off">Hidden</option><option value="always">Always on (de-cluttered)</option></select>
+            <p class="muted small">Hover a tower to reveal its name; select to keep it visible. Façade text stays attached to the walls.</p>
+            <label class="check"><input id="showDeclared" type="checkbox" checked> <span class="swatch cyan"></span> REVIEWED DECLARATIONS</label>
+            <label class="check"><input id="showProvisional" type="checkbox" checked> <span class="swatch violet"></span> PROVISIONAL SOURCE GEOMETRY</label>
+            <label class="check"><input id="showObserved" type="checkbox" checked> <span class="swatch amber"></span> REPORTED COVERAGE (UNVERIFIED)</label>
+            <label class="check"><input id="showConnections" type="checkbox" checked> <span class="swatch violet"></span> RELATIONSHIPS</label>
+            <label class="check"><input id="showFacades" type="checkbox" checked> <span class="swatch blue"></span> DATA FACADES</label>
+            <label for="trackpadScroll">TOUCHPAD TWO-FINGER SCROLL</label>
+            <select id="trackpadScroll"><option value="pan" selected>Pan camera (pinch zooms)</option><option value="zoom">Zoom camera (legacy)</option></select>
+            <label for="navigationFeel">NAVIGATION FEEL</label>
+            <select id="navigationFeel"><option value="precise">Precise / quieter movements</option><option value="balanced" selected>Balanced (default)</option><option value="responsive">Responsive / faster movements</option></select>
+            <p class="muted small">Touchscreen: one finger orbits the selected tower or gem; two-finger drag pans gently on both axes; pinch zooms from the world point between your fingers (no twist rotation). Touchpads: two-finger scroll follows the choice above; Ctrl+scroll/pinch zooms at the cursor; Alt+scroll orbits. Double-click or double-tap a façade to Enhance. Click the floating polyhedron to inspect its axes. Left-drag or one finger orbits; right/middle/Shift-drag or two fingers pans; wheel or pinch zooms at the pointer.</p>
+            <div class="camera-controls"><button id="resetCamera" type="button">↺ RESET CAMERA</button><button id="toggleMotion" type="button" aria-pressed="true">Ⅱ PAUSE MOTION</button></div>
+            </div>
+          </div>
+          <div class="scene-right is-hidden is-summary" id="inspector" aria-hidden="true">
+            <div class="panel-heading"><span>ORGANIZATIONAL OBSERVATORY</span><button id="closeInspector" class="icon-button panel-tool" aria-label="Clear selection">×</button></div>
+            <div class="inspector-title-row"><div><div class="eyebrow" id="inspectIdentifier">SELECT A STRUCTURE</div><h2 id="inspectName">The Gibson City</h2></div><div class="orb">◇</div></div>
+            <div class="data-label" id="inspectStatus">Explore structures and their evidence.</div>
+            <div class="observatory-actions" id="observatoryActions">
+              <button id="inspectorExpand" type="button" class="primary-btn" aria-expanded="false">OPEN EVIDENCE &amp; GEOMETRY</button>
+              <button id="inspectorCollapse" type="button" hidden>COMPACT VIEW</button>
+              <button id="inspectorInvestigate" type="button">INVESTIGATE</button>
+              <button id="inspectorEnhance" type="button" title="Lift this building into a movable 2-D window">◈ ENHANCE 2-D</button>
+              <button id="inspectorIsolate" type="button">ISOLATE</button>
+              <button id="inspectorSource" type="button">ADD SOURCE</button>
+            </div>
+            <div class="inspector-tabs" role="tablist"><button class="active" data-inspector="evidence">EVIDENCE</button><button data-inspector="reports">REPORTS</button><button data-inspector="geometry">GEOMETRY</button><button data-inspector="history">HISTORY</button><button data-inspector="compute">COMPUTE</button></div>
+            <div id="inspectorBody" class="inspector-content" aria-live="polite"><p class="muted">Click a building to inspect its organization. In source-backed mode, only claims and available verified artifacts are shown.</p></div>
+          </div>
+          <div id="cityContextMenu" class="city-context-menu" role="menu" aria-label="Organization actions" hidden>
+            <div id="contextName" class="context-name"></div>
+            <button type="button" data-context-action="inspect" role="menuitem">INSPECT ORGANIZATION</button>
+            <button type="button" data-context-action="enhance" role="menuitem">◈ ENHANCE / 2-D FAÇADES</button>
+            <button type="button" data-context-action="investigate" role="menuitem">INVESTIGATE</button>
+            <button type="button" data-context-action="source" role="menuitem">CONTRIBUTE SOURCE</button>
+            <button type="button" data-context-action="isolate" role="menuitem">ISOLATE BUILDING</button>
+            <button type="button" data-context-action="history" role="menuitem">VIEW HISTORY</button>
+          </div>
+          <div id="cityToast" class="city-toast" role="status" aria-live="polite" hidden></div>
+          <div class="scene-info"><span id="renderStatus">INITIALIZING VIEW</span><span class="scene-keyhint">HOVER IDENTIFY · DRAG ORBIT · TWO-FINGER PAN / PINCH · DOUBLE-CLICK ENHANCE</span></div>
+          <div class="chronicle"><div class="chronicle-label"><span>CYBERNETIC CHRONICLE</span><strong id="yearText">2026</strong></div><div class="time-row"><span>2017</span><input id="timeline" type="range" min="2017" max="2026" value="2026" step="1" aria-label="Select simulated historical year"><span>2026</span></div><div class="chronicle-note" id="timelineInfo">Synthetic demonstration — historical changes are simulated.</div></div>
+        </div>
+      </section>
+      <section id="archiveView" class="view document-view" aria-labelledby="archiveHeading">
+        <div class="doc-head"><div class="eyebrow">SOURCE-BACKED / VERSIONED RESEARCH</div><h1 id="archiveHeading">Public organization archive</h1><p>Shared across visitors connected to this Atlas instance. Operator-reviewed publications are distinguished from preliminary baselines and unpublished nominations. Provisional, automatically acquired excerpts are visibly distinguished from operator-reviewed declarations. Unreviewed content is not a finding. An empty assessment means no conclusion, not a negative assessment.</p></div>
+        <div class="content-grid"><div><div class="content-panel"><label for="archiveSearch">FIND AN ORGANIZATION</label><input id="archiveSearch" placeholder="Search company or ticker…" autocomplete="off"><label for="archiveFilter">PUBLICATION FILTER</label><select id="archiveFilter"><option value="all">All organizations</option><option value="operator_reviewed_published">Operator-reviewed publications</option><option value="preliminary_unreviewed">Preliminary baselines</option><option value="not_published">Unpublished nominations</option></select><div id="archiveInfo" class="muted small" aria-live="polite"></div><div id="archiveList"></div><button id="archiveLoadMore" type="button" hidden>LOAD MORE ORGANIZATIONS</button></div></div><div><div id="archiveDetail" class="content-panel detail-pane"><div class="empty-state">Select an organization to inspect its propositions, sources and immutable publications.</div></div></div></div>
+      </section>
+      <section id="commonsView" class="view document-view" aria-labelledby="commonsHeading">
+        <div class="doc-head"><div class="eyebrow">CONTRIBUTOR SOVEREIGNTY / CATNAP</div><h1 id="commonsHeading">Compute belongs to the contributor.</h1><p>Direct research priorities, nominate organizations, and optionally perform real lexical similarity analysis in a local browser worker, with explicit choice to submit an unreviewed result. Nothing starts without consent.</p></div>
+        <div class="content-grid"><div>
+          <div class="content-panel"><h2>01 / Choose an investigation</h2><label for="companySelect">ORGANIZATION</label><select id="companySelect"></select><div class="fields"><div><label for="focus">RESEARCH FOCUS</label><select id="focus"><option value="all">Whole organization</option><option value="climate">Climate & environment</option><option value="people">People & labor</option><option value="governance">Governance & integrity</option><option value="customer">Customer obligations</option><option value="innovation">Innovation</option><option value="finance">Finance & allocation</option><option value="quality">Product quality</option></select></div><div><label for="priority">PRIORITY</label><select id="priority"><option value="1">1 — Curious</option><option value="2">2 — Interested</option><option value="3" selected>3 — Important</option><option value="4">4 — High</option><option value="5">5 — Urgent</option></select></div></div><button id="savePriority" class="primary-btn">SAVE RESEARCH PRIORITY</button><div id="priorityMessage" class="message" role="status"></div></div>
+          <div class="content-panel"><h2>02 / Nominate an organization</h2><p class="muted small">Nominations enter the public holding grid immediately; fetched passages and preliminary lexical shapes can appear before legal identity is verified. Operator verification remains required for reviewed publication.</p><label for="nomName">LEGAL NAME</label><input id="nomName" maxlength="100" placeholder="Organization name"><div class="fields"><div><label for="nomTicker">TICKER (OPTIONAL)</label><input id="nomTicker" maxlength="20"></div><div><label for="nomCountry">JURISDICTION (OPTIONAL)</label><input id="nomCountry" maxlength="60"></div></div><button id="nominate">NOMINATE</button><div id="nomMessage" class="message" role="status"></div></div>
+          <div class="content-panel"><h2>03 / Suggest source evidence</h2><p class="muted small">Public-source propositions go into a <strong>private pending-review inbox</strong>. They are not added to the public company's façades or research archive until operator review and publication. An optional server-side acquisition worker can fetch eligible public HTTPS sites independently of Catnap. Operator review is still required to publish *reviewed* declarations; fetched material appears separately as provisional source text.</p>
+            <label for="suggestCompany">ORGANIZATION</label><select id="suggestCompany"></select>
+            <div class="fields"><div><label for="suggestDomain">EVIDENCE DOMAIN</label><select id="suggestDomain"><option>Environment</option><option>Governance</option><option>People</option><option>Integrity</option><option>Customer</option><option>Innovation</option><option>Growth</option><option>Quality</option><option>Society</option></select></div><div><label for="suggestModality">TYPE</label><select id="suggestModality"><option value="value">Value / principle</option><option value="commitment">Commitment</option><option value="target">Target</option><option value="strategy">Strategy</option><option value="aspiration">Aspiration</option><option value="obligation">Obligation</option><option value="prohibition">Prohibition</option></select></div></div>
+            <label for="suggestText">PROPOSITION (SOURCE-BASED PARAPHRASE)</label><textarea id="suggestText" rows="4" maxlength="1800" placeholder="Describe one specific, source-supported public statement (20–1800 characters)."></textarea>
+            <label for="suggestUrl">ORIGINAL PUBLIC HTTPS SOURCE</label><input id="suggestUrl" maxlength="1500" type="url" placeholder="https://...">
+            <button id="suggestEvidence" class="primary-btn">SEND TO SOURCE REVIEW</button><div id="suggestMessage" class="message" role="status"></div></div>
+        </div><div>
+          <div class="content-panel"><div class="flex-between"><h2>04 / Catnap constitution</h2><span id="catnapState" class="pill">NOT AUTHORIZED</span></div><p class="muted small">This browser prototype uses a dedicated CPU worker for source-backed TF-IDF comparisons. It does not access your GPU, publish results, or enforce operating-system resource limits.</p>
+          <div class="choices"><label><input type="radio" name="catnapMode" value="directed" checked> Directed: selected organization</label><label><input type="radio" name="catnapMode" value="commons"> Commons: eligible research queue</label><label><input type="radio" name="catnapMode" value="hybrid"> Hybrid: directed, then commons</label></div>
+          <div class="fields"><div><label for="idleMinutes">IDLE THRESHOLD</label><select id="idleMinutes"><option value="1">1 minute</option><option value="5" selected>5 minutes</option><option value="15">15 minutes</option><option value="30">30 minutes</option></select></div><div><label for="workerDuty">CPU WORKER PACING</label><select id="workerDuty"><option value="0">One task, then stop</option><option value="30" selected>At most once / 30s</option><option value="120">At most once / 2min</option></select></div></div>
+          <label class="consent"><input type="checkbox" id="catnapConsent"><span>I CONSENT to running a local lexical-analysis Web Worker while this tab is open, under the selected mode. I may revoke consent at any time.</span></label>
+          <label class="consent"><input type="checkbox" id="shareResults"><span>OPTIONAL: send completed source-only lexical comparisons to this local Atlas instance for independent algorithmic rechecking and a <strong>shared unreviewed submission inbox</strong>. Enabling this permits exclusive task leasing to reduce duplicate work across visitors. No publication, credits or entitlement follow from submission.</span></label>
+          <div class="buttonbar"><button id="startCatnap" class="primary-btn">AUTHORIZE CATNAP</button><button id="stopCatnap" disabled>REVOKE / STOP</button><button id="runNow" disabled>RUN ONCE NOW</button></div><div id="workerMessage" class="message" role="status">No computation is running.</div><div class="small muted" id="lastWork"></div>
+          </div><div class="content-panel"><div class="flex-between"><h2>Commons research queue (shared)</h2><button id="refreshQueue">↻ REFRESH</button></div><div id="queueList" class="queue-list"></div><div class="eyebrow" style="margin-top:18px">SHARED RESEARCH PIPELINE</div><div id="researchPipeline" class="queue-list" aria-live="polite"></div></div><div class="content-panel"><div class="flex-between"><h2>Received shared compute</h2><button id="refreshSubmissions">↻ REFRESH</button></div><div id="submissionList" class="queue-list"><p class="muted">No submissions loaded.</p></div></div>
+        </div></div>
+      </section>
+      <section id="reviewView" class="view document-view review-view" aria-labelledby="reviewHeading">
+        <div class="doc-head">
+          <div class="eyebrow">CONTROLLED PUBLICATION / SOURCE PROVENANCE</div>
+          <h1 id="reviewHeading">Operator Review Desk</h1>
+          <p>Inspect original source records, reject or forward candidate excerpts, review attributed propositions, verify legal identity, and publish explicit reviewed snapshots. Machine-extracted public text can appear in the provisional city immediately, prominently labeled as unreviewed. Human oversight is required to promote it to reviewed declarations or published findings.</p>
+        </div>
+        <div id="reviewAuth" class="content-panel review-auth">
+          <h2>Authenticate as an operator</h2>
+          <p class="muted small">Requires the server's existing <code>CCA_ADMIN_TOKEN</code> or <code>--admin-token-file</code>. Paste the contents of ~/.cca-admin-token, not the filename, a shell variable, or your Google login. The token is loaded at server startup and stays in this tab's memory; it is never stored in the browser or included in links.</p>
+          <label for="reviewToken">OPERATOR BEARER TOKEN</label>
+          <div class="review-auth-row"><input id="reviewToken" type="password" placeholder="Paste operator token" autocomplete="off" spellcheck="false"><button id="reviewUnlock" class="primary-btn" type="button">UNLOCK DESK</button><button id="reviewLock" type="button" hidden>LOCK / CLEAR</button></div>
+          <div id="reviewAuthMessage" class="message" role="status">Only authorized operators can read the private acquisition and evidence inboxes.</div>
+        </div>
+        <div id="reviewWorkspace" hidden>
+          <div class="review-toolbar content-panel">
+            <div><label for="reviewCompany">ORGANIZATION</label><select id="reviewCompany"><option value="">All organizations</option></select></div>
+            <button id="reviewRefresh" type="button">↻ REFRESH REVIEW QUEUES</button>
+            <span id="reviewCount" class="muted small" role="status">Private review queues not loaded.</span>
+          </div>
+          <div class="review-tabbar" role="tablist" aria-label="Operator review phases">
+            <button data-review-step="sources" class="active" type="button">01 / ACQUIRED SOURCES</button>
+            <button data-review-step="excerpts" type="button">02 / EXCERPTS</button>
+            <button data-review-step="evidence" type="button">03 / EVIDENCE</button>
+            <button data-review-step="identity" type="button">04 / IDENTITY</button>
+            <button data-review-step="publication" type="button">05 / PUBLICATION</button>
+            <button data-review-step="reports" type="button">06 / REPORTED ACTIONS</button>
+          </div>
+          <div id="reviewMessage" class="message review-message" role="status">Review each source against its original public document before deciding.</div>
+          <section data-review-panel="reports" class="review-panel" aria-label="Reported action evidence governance" hidden>
+            <div class="content-panel"><h2>Independent reporting and observed-action candidates</h2><p class="muted small">GDELT articles are leads; extracted text is attributed to an original publisher. Verification here checks attribution and faithful characterization of the source, NOT whether the alleged event occurred. Rejection removes the active report but preserves the append-only event record.</p><div id="reviewReports"></div></div>
+          </section>
+          <section data-review-panel="sources" class="review-panel" aria-label="Acquisition source inventory">
+            <div class="content-panel"><h2>Source inventory and acquisition diagnostics</h2><p class="muted small">Fetched SEC metadata indexes may contain no extractable organizational statements. A completed acquisition job is not proof that a usable filing was collected. Open original source URLs and verify document content, origin, and SHA-256 before forwarding anything.</p><div id="reviewJobs"></div><div id="reviewSources"></div><div id="reviewEmptyGuidance" class="warning" hidden>No candidate excerpts were produced. Nothing is available to approve yet. Try a smaller, public HTTPS page in Gibson City → Investigate → Direct → Official public source, or review the acquisition size-limit diagnostic. Do not approve the JSON indexes as declarations. <button id="reviewAcquireMore" type="button">OPEN INVESTIGATE → DIRECT</button></div></div>
+          </section>
+          <section data-review-panel="excerpts" class="review-panel" aria-label="Candidate excerpts" hidden>
+            <div class="content-panel"><h2>Exact candidate excerpts</h2><p class="muted small">Machine-extracted verbatim text is unreviewed. Confirm the source and contextual meaning independently. Select a domain and statement type to forward to a second evidence-review queue, or reject with a reason.</p><div id="reviewExcerpts"></div></div>
+          </section>
+          <section data-review-panel="evidence" class="review-panel" aria-label="Source-backed proposition review" hidden>
+            <div class="content-panel"><h2>Evidence suggestion review</h2><p class="muted small">Verify source attribution and paraphrase independently. Approval stages evidence for a potential snapshot; it does not publish a declaration or create a behavioral finding.</p><div id="reviewEvidence"></div></div>
+          </section>
+          <section data-review-panel="identity" class="review-panel" aria-label="Organization identity verification" hidden>
+            <div class="content-panel"><h2>Verify legal identity</h2><p class="muted small">Confirm the selected organization's legal entity and its relationship to the acquired documents, using authoritative evidence. SEC ticker matches alone are leads, not independent verification.</p><div id="reviewIdentitySummary" class="review-record"></div><label for="reviewIdentityNote">VERIFICATION RATIONALE (20–1500 CHARACTERS)</label><textarea id="reviewIdentityNote" rows="4" maxlength="1500" placeholder="Record exact legal name, ticker/CIK or registration identifier, jurisdiction and independently checked sources."></textarea><button id="reviewVerifyIdentity" type="button" class="primary-btn">VERIFY SELECTED IDENTITY</button></div>
+          </section>
+          <section data-review-panel="publication" class="review-panel" aria-label="Versioned publication governance" hidden>
+            <div class="content-panel"><h2>Propose a versioned declaration snapshot</h2><p class="muted small">A proposal requires operator-verified legal identity and approved source-backed evidence. It must then be separately approved before a distinct Publish action. Content digests are checked again at review and publication to prevent stale-source releases.</p><div id="reviewPublicationSummary" class="review-record"></div><div class="fields"><div><label for="reviewVersion">VERSION LABEL</label><input id="reviewVersion" maxlength="64" placeholder="0.1-public-declarations"></div></div><label for="reviewSynopsis">REVIEWED SNAPSHOT SYNOPSIS (30–3000 CHARACTERS)</label><textarea id="reviewSynopsis" rows="4" maxlength="3000" placeholder="Declaration-only synopsis with limitations and cited evidence; no adverse conclusions."></textarea><button id="reviewCreateProposal" type="button">CREATE REVIEW PROPOSAL</button></div>
+            <div class="content-panel"><h2>Research proposals and publication decisions</h2><p class="muted small">Publishing records an operator-reviewed source snapshot; it is not independent certification or a hypocrisy/corruption finding. An explicit confirmation is required.</p><div id="reviewProposals"></div></div>
+          </section>
+        </div>
+      </section>
+      <section id="accountView" class="view document-view" aria-labelledby="accountHeading">
+        <div class="doc-head"><div class="eyebrow">PERSISTENT IDENTITY / RESEARCH OPERATIONS</div>
+          <h1 id="accountHeading">My Atlas &amp; Operations</h1>
+          <p>Research is shared. Your selected views and personal investigation shortlist are private to your signed-in account. Server network activity is measured separately from browser activity.</p></div>
+        <div class="content-grid"><div>
+          <div class="content-panel"><h2>01 / Identity and saved workspace</h2>
+            <div id="authStatus" class="muted small">Checking sign-in…</div>
+            <div class="buttonbar" style="margin-top:12px"><button id="signInGoogle" type="button" class="primary-btn">SIGN IN WITH GOOGLE</button>
+              <button id="signOutGoogle" type="button" hidden>LOG OUT</button></div>
+            <p class="caption">Optional sign-in. No Google access to your email or Drive is requested. Existing local guest settings remain available in this browser.</p>
+            <div id="cloudViewStatus" class="message small" role="status"></div>
+          </div>
+          <div class="content-panel"><h2>02 / My research queue</h2>
+            <p class="muted small">Personal priorities and saved investigations; the shared research backlog remains public. Adding an entry here does not authorize Catnap or automatically launch web requests.</p>
+            <label for="myQueueCompany">ORGANIZATION</label><select id="myQueueCompany"></select>
+            <div class="fields"><div><label for="myQueueFocus">FOCUS</label><select id="myQueueFocus"><option value="all">Whole organization</option><option value="climate">Environment</option><option value="people">People</option><option value="governance">Governance</option><option value="customer">Customer</option><option value="innovation">Innovation</option><option value="finance">Finance</option><option value="quality">Quality</option></select></div>
+            <div><label for="myQueuePriority">PRIORITY</label><select id="myQueuePriority"><option value="1">1 / LOW</option><option value="2">2</option><option value="3" selected>3 / NORMAL</option><option value="4">4</option><option value="5">5 / HIGH</option></select></div></div>
+            <div class="buttonbar"><button id="addToMyQueue" type="button">SAVE TO MY QUEUE</button><button id="refreshMyQueue" type="button">REFRESH</button></div>
+            <div id="myQueueStatus" class="message small" role="status"></div>
+            <div id="myQueueRows" class="queue-list"></div>
+          </div></div><div>
+          <div class="content-panel"><div class="flex-between"><h2>03 / Storage and outbound research</h2><button id="refreshTelemetry" type="button">REFRESH METRICS</button></div>
+            <p class="muted small">Total source storage includes files outside SQLite. Counters count the server's HTTPS calls, including robots-policy checks, not web requests from visitor devices.</p>
+            <div id="telemetrySummary" class="metrics-grid" aria-live="polite"></div>
+            <h3>Recent outbound requests by host and pipeline</h3><div id="telemetryNetwork" class="queue-list muted small">No measurements loaded.</div>
+            <h3>Storage samples (five-minute resolution)</h3><div id="telemetryHistory" class="queue-list muted small">No samples loaded.</div>
+          </div>
+          <div class="content-panel"><h2>04 / My attributable requests</h2>
+            <p class="muted small">Available after Google sign-in. Tasks initiated without an authenticated session or by scheduled maintenance are counted separately as anonymous or system.</p>
+            <div id="myOutboundMetrics" class="muted small">Sign in to see attribution.</div>
+          </div></div></div>
+      </section>
+      <section id="methodView" class="view document-view" aria-labelledby="methodHeading"><div class="doc-head"><div class="eyebrow">READ BEFORE INTERPRETING</div><h1 id="methodHeading">A visualization is not a verdict.</h1><p>These boundaries are constitutive of the Atlas, not optional disclaimers.</p></div><div class="method-grid">
+        <article class="content-panel"><h2>01 / Declared ≠ observed</h2><p>Public commitments are source-linked propositions. Independent observations are a different evidence corpus. Third-party news discovery now yields explicitly provisional publisher reports, not established behavioral facts. All adverse classifications remain null.</p></article>
+        <article class="content-panel"><h2>02 / A readable hull is still not a verdict</h2><p>The Atlas may render a faceted lexical hull around declaration points so visitors can see the structure. That visual hull remains a display aid built from source-linked text projections, not a moral score or a reconstructed organizational motive.</p></article>
+        <article class="content-panel"><h2>03 / Three selectable city layouts</h2><p>Semantic, geographic and relational layouts are interaction modes. A cross-company comparison requires comparable source embeddings; geographic placement needs verified coordinates; relational placement needs documented edges. Without them, real records use an explicitly unscored holding grid.</p></article>
+        <article class="content-panel"><h2>04 / The four façades</h2><p>Principles display values and prohibitions; intentions show goals and plans; the observation face shows provisional third-party reporting (not established actions); analysis requires reviewed comparisons. Unknown surfaces show an unassessed state instead of fabricated graphics.</p></article>
+        <article class="content-panel"><h2>05 / PoliC provenance</h2><p>Reviewed publication requires an explicit server-side operator decision; a reviewed computation is never automatically a behavioral finding. The single-server ledger uses an append-only SHA-256 hash chain for nominations, source suggestions, reviews, and publication events. It is not independently witnessed and does not constitute signed, distributed PPIP. Published research versions remain distinct from user suggestions.</p></article>
+        <article class="content-panel"><h2>06 / Consent is not inactivity</h2><p>Catnap requires active authorization. Inactivity merely gates an already consented worker; revocation terminates it. Browser workers cannot enforce temperature, GPU caps or OS-level niceness; those require a native Catnap runtime.</p></article>
+      </div><div class="content-panel ledger"><div class="flex-between"><h2>Local provenance ledger</h2><button id="loadLedger">VERIFY CHAIN</button></div><div id="ledgerBody" class="muted">Click Verify Chain to inspect locally recorded preference and nomination events.</div></div></section>
+    </main>
+    <footer class="foot"><span>NO POLYC WITHOUT POLIC. CULPABILITY WITH CLARITY.</span><span id="footerCount">ARCHIVE INITIALIZING</span><span>SHARED SINGLE INSTANCE · NO TRACKING · BSD-3-CLAUSE</span></footer>
+  </div>
+</body>
+</html>

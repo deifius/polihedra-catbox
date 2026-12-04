@@ -1,0 +1,1382 @@
+{
+  "capture": null,
+  "caveat": "Lexical projection of analyst paraphrases; not a validated moral, legal or behavioral assessment.",
+  "company_id": "vaisala",
+  "corruption": null,
+  "domain_counts": {
+    "Customer": 4,
+    "Environment": 6,
+    "Governance": 3,
+    "Growth": 7,
+    "Innovation": 6,
+    "Integrity": 7,
+    "People": 6,
+    "Purpose": 4,
+    "Quality": 4,
+    "Society": 3
+  },
+  "embedding_model": "none",
+  "explained_variance_ratio": [
+    0.018092,
+    0.026551,
+    0.028614
+  ],
+  "geometry_status": "3d_projection_only_not_full_polyhedron",
+  "hypocrisy": null,
+  "method": "tfidf_bigram_svd_3d_lexical_baseline",
+  "n_propositions": 50,
+  "nearest_neighbors": [
+    {
+      "neighbors": [
+        {
+          "cosine": 0.108927,
+          "proposition_id": "V008"
+        },
+        {
+          "cosine": 0.079728,
+          "proposition_id": "V028"
+        },
+        {
+          "cosine": 0.07615,
+          "proposition_id": "V045"
+        }
+      ],
+      "proposition_id": "V001"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.127978,
+          "proposition_id": "V003"
+        },
+        {
+          "cosine": 0.064557,
+          "proposition_id": "V046"
+        },
+        {
+          "cosine": 0.055723,
+          "proposition_id": "V004"
+        }
+      ],
+      "proposition_id": "V002"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.127978,
+          "proposition_id": "V002"
+        },
+        {
+          "cosine": 0.067879,
+          "proposition_id": "V046"
+        },
+        {
+          "cosine": 0.05859,
+          "proposition_id": "V004"
+        }
+      ],
+      "proposition_id": "V003"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.095823,
+          "proposition_id": "V008"
+        },
+        {
+          "cosine": 0.07469,
+          "proposition_id": "V028"
+        },
+        {
+          "cosine": 0.059708,
+          "proposition_id": "V032"
+        }
+      ],
+      "proposition_id": "V004"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.316862,
+          "proposition_id": "V006"
+        },
+        {
+          "cosine": 0.078377,
+          "proposition_id": "V007"
+        },
+        {
+          "cosine": 0.074959,
+          "proposition_id": "V014"
+        }
+      ],
+      "proposition_id": "V005"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.316862,
+          "proposition_id": "V005"
+        },
+        {
+          "cosine": 0.096963,
+          "proposition_id": "V030"
+        },
+        {
+          "cosine": 0.068984,
+          "proposition_id": "V007"
+        }
+      ],
+      "proposition_id": "V006"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.172363,
+          "proposition_id": "V047"
+        },
+        {
+          "cosine": 0.078377,
+          "proposition_id": "V005"
+        },
+        {
+          "cosine": 0.074891,
+          "proposition_id": "V035"
+        }
+      ],
+      "proposition_id": "V007"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.108927,
+          "proposition_id": "V001"
+        },
+        {
+          "cosine": 0.095823,
+          "proposition_id": "V004"
+        },
+        {
+          "cosine": 0.07469,
+          "proposition_id": "V028"
+        }
+      ],
+      "proposition_id": "V008"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.082205,
+          "proposition_id": "V041"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V001"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V002"
+        }
+      ],
+      "proposition_id": "V009"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.100551,
+          "proposition_id": "V042"
+        },
+        {
+          "cosine": 0.091641,
+          "proposition_id": "V047"
+        },
+        {
+          "cosine": 0.084994,
+          "proposition_id": "V013"
+        }
+      ],
+      "proposition_id": "V010"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.085839,
+          "proposition_id": "V017"
+        },
+        {
+          "cosine": 0.083746,
+          "proposition_id": "V034"
+        },
+        {
+          "cosine": 0.067406,
+          "proposition_id": "V039"
+        }
+      ],
+      "proposition_id": "V011"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.076919,
+          "proposition_id": "V014"
+        },
+        {
+          "cosine": 0.05826,
+          "proposition_id": "V004"
+        },
+        {
+          "cosine": 0.05826,
+          "proposition_id": "V008"
+        }
+      ],
+      "proposition_id": "V012"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.220086,
+          "proposition_id": "V014"
+        },
+        {
+          "cosine": 0.124665,
+          "proposition_id": "V036"
+        },
+        {
+          "cosine": 0.084994,
+          "proposition_id": "V010"
+        }
+      ],
+      "proposition_id": "V013"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.220086,
+          "proposition_id": "V013"
+        },
+        {
+          "cosine": 0.218237,
+          "proposition_id": "V035"
+        },
+        {
+          "cosine": 0.076919,
+          "proposition_id": "V012"
+        }
+      ],
+      "proposition_id": "V014"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.0,
+          "proposition_id": "V001"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V002"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V003"
+        }
+      ],
+      "proposition_id": "V015"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.087318,
+          "proposition_id": "V045"
+        },
+        {
+          "cosine": 0.06213,
+          "proposition_id": "V050"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V001"
+        }
+      ],
+      "proposition_id": "V016"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.085839,
+          "proposition_id": "V011"
+        },
+        {
+          "cosine": 0.070946,
+          "proposition_id": "V041"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V001"
+        }
+      ],
+      "proposition_id": "V017"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.0,
+          "proposition_id": "V001"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V002"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V003"
+        }
+      ],
+      "proposition_id": "V018"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.11342,
+          "proposition_id": "V036"
+        },
+        {
+          "cosine": 0.06635,
+          "proposition_id": "V044"
+        },
+        {
+          "cosine": 0.057459,
+          "proposition_id": "V029"
+        }
+      ],
+      "proposition_id": "V019"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.213235,
+          "proposition_id": "V023"
+        },
+        {
+          "cosine": 0.202658,
+          "proposition_id": "V026"
+        },
+        {
+          "cosine": 0.143672,
+          "proposition_id": "V048"
+        }
+      ],
+      "proposition_id": "V020"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.0,
+          "proposition_id": "V001"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V002"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V003"
+        }
+      ],
+      "proposition_id": "V021"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.063235,
+          "proposition_id": "V044"
+        },
+        {
+          "cosine": 0.057002,
+          "proposition_id": "V026"
+        },
+        {
+          "cosine": 0.048602,
+          "proposition_id": "V027"
+        }
+      ],
+      "proposition_id": "V022"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.267496,
+          "proposition_id": "V024"
+        },
+        {
+          "cosine": 0.25229,
+          "proposition_id": "V026"
+        },
+        {
+          "cosine": 0.213235,
+          "proposition_id": "V020"
+        }
+      ],
+      "proposition_id": "V023"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.267496,
+          "proposition_id": "V023"
+        },
+        {
+          "cosine": 0.086745,
+          "proposition_id": "V050"
+        },
+        {
+          "cosine": 0.072954,
+          "proposition_id": "V026"
+        }
+      ],
+      "proposition_id": "V024"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.0,
+          "proposition_id": "V001"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V002"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V003"
+        }
+      ],
+      "proposition_id": "V025"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.25229,
+          "proposition_id": "V023"
+        },
+        {
+          "cosine": 0.202658,
+          "proposition_id": "V020"
+        },
+        {
+          "cosine": 0.089768,
+          "proposition_id": "V050"
+        }
+      ],
+      "proposition_id": "V026"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.084292,
+          "proposition_id": "V013"
+        },
+        {
+          "cosine": 0.057367,
+          "proposition_id": "V044"
+        },
+        {
+          "cosine": 0.051712,
+          "proposition_id": "V026"
+        }
+      ],
+      "proposition_id": "V027"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.087405,
+          "proposition_id": "V032"
+        },
+        {
+          "cosine": 0.079728,
+          "proposition_id": "V001"
+        },
+        {
+          "cosine": 0.07469,
+          "proposition_id": "V004"
+        }
+      ],
+      "proposition_id": "V028"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.063461,
+          "proposition_id": "V048"
+        },
+        {
+          "cosine": 0.058683,
+          "proposition_id": "V011"
+        },
+        {
+          "cosine": 0.057459,
+          "proposition_id": "V019"
+        }
+      ],
+      "proposition_id": "V029"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.096963,
+          "proposition_id": "V006"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V001"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V002"
+        }
+      ],
+      "proposition_id": "V030"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.0,
+          "proposition_id": "V001"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V002"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V003"
+        }
+      ],
+      "proposition_id": "V031"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.087405,
+          "proposition_id": "V028"
+        },
+        {
+          "cosine": 0.078746,
+          "proposition_id": "V047"
+        },
+        {
+          "cosine": 0.070517,
+          "proposition_id": "V007"
+        }
+      ],
+      "proposition_id": "V032"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.0,
+          "proposition_id": "V001"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V002"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V003"
+        }
+      ],
+      "proposition_id": "V033"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.09082,
+          "proposition_id": "V043"
+        },
+        {
+          "cosine": 0.083746,
+          "proposition_id": "V011"
+        },
+        {
+          "cosine": 0.066491,
+          "proposition_id": "V035"
+        }
+      ],
+      "proposition_id": "V034"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.218237,
+          "proposition_id": "V014"
+        },
+        {
+          "cosine": 0.210208,
+          "proposition_id": "V048"
+        },
+        {
+          "cosine": 0.079614,
+          "proposition_id": "V040"
+        }
+      ],
+      "proposition_id": "V035"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.22201,
+          "proposition_id": "V037"
+        },
+        {
+          "cosine": 0.124665,
+          "proposition_id": "V013"
+        },
+        {
+          "cosine": 0.11342,
+          "proposition_id": "V019"
+        }
+      ],
+      "proposition_id": "V036"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.22201,
+          "proposition_id": "V036"
+        },
+        {
+          "cosine": 0.065097,
+          "proposition_id": "V011"
+        },
+        {
+          "cosine": 0.061989,
+          "proposition_id": "V043"
+        }
+      ],
+      "proposition_id": "V037"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.072737,
+          "proposition_id": "V047"
+        },
+        {
+          "cosine": 0.065859,
+          "proposition_id": "V034"
+        },
+        {
+          "cosine": 0.055485,
+          "proposition_id": "V011"
+        }
+      ],
+      "proposition_id": "V038"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.271061,
+          "proposition_id": "V045"
+        },
+        {
+          "cosine": 0.132816,
+          "proposition_id": "V046"
+        },
+        {
+          "cosine": 0.067406,
+          "proposition_id": "V011"
+        }
+      ],
+      "proposition_id": "V039"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.079614,
+          "proposition_id": "V035"
+        },
+        {
+          "cosine": 0.072356,
+          "proposition_id": "V014"
+        },
+        {
+          "cosine": 0.0,
+          "proposition_id": "V001"
+        }
+      ],
+      "proposition_id": "V040"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.082205,
+          "proposition_id": "V009"
+        },
+        {
+          "cosine": 0.070946,
+          "proposition_id": "V017"
+        },
+        {
+          "cosine": 0.058313,
+          "proposition_id": "V011"
+        }
+      ],
+      "proposition_id": "V041"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.100551,
+          "proposition_id": "V010"
+        },
+        {
+          "cosine": 0.076376,
+          "proposition_id": "V047"
+        },
+        {
+          "cosine": 0.070837,
+          "proposition_id": "V013"
+        }
+      ],
+      "proposition_id": "V042"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.09082,
+          "proposition_id": "V034"
+        },
+        {
+          "cosine": 0.071008,
+          "proposition_id": "V035"
+        },
+        {
+          "cosine": 0.06216,
+          "proposition_id": "V048"
+        }
+      ],
+      "proposition_id": "V043"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.082388,
+          "proposition_id": "V013"
+        },
+        {
+          "cosine": 0.080931,
+          "proposition_id": "V036"
+        },
+        {
+          "cosine": 0.067282,
+          "proposition_id": "V026"
+        }
+      ],
+      "proposition_id": "V044"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.271061,
+          "proposition_id": "V039"
+        },
+        {
+          "cosine": 0.087318,
+          "proposition_id": "V016"
+        },
+        {
+          "cosine": 0.07615,
+          "proposition_id": "V001"
+        }
+      ],
+      "proposition_id": "V045"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.132816,
+          "proposition_id": "V039"
+        },
+        {
+          "cosine": 0.073752,
+          "proposition_id": "V001"
+        },
+        {
+          "cosine": 0.070708,
+          "proposition_id": "V045"
+        }
+      ],
+      "proposition_id": "V046"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.172363,
+          "proposition_id": "V007"
+        },
+        {
+          "cosine": 0.091641,
+          "proposition_id": "V010"
+        },
+        {
+          "cosine": 0.078746,
+          "proposition_id": "V032"
+        }
+      ],
+      "proposition_id": "V047"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.210208,
+          "proposition_id": "V035"
+        },
+        {
+          "cosine": 0.143672,
+          "proposition_id": "V020"
+        },
+        {
+          "cosine": 0.065559,
+          "proposition_id": "V007"
+        }
+      ],
+      "proposition_id": "V048"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.060903,
+          "proposition_id": "V024"
+        },
+        {
+          "cosine": 0.060527,
+          "proposition_id": "V034"
+        },
+        {
+          "cosine": 0.055357,
+          "proposition_id": "V002"
+        }
+      ],
+      "proposition_id": "V049"
+    },
+    {
+      "neighbors": [
+        {
+          "cosine": 0.089768,
+          "proposition_id": "V026"
+        },
+        {
+          "cosine": 0.086745,
+          "proposition_id": "V024"
+        },
+        {
+          "cosine": 0.068556,
+          "proposition_id": "V023"
+        }
+      ],
+      "proposition_id": "V050"
+    }
+  ],
+  "points": [
+    {
+      "coords": [
+        0.070874,
+        0.073035,
+        0.214064
+      ],
+      "domain": "Purpose",
+      "id": "V001",
+      "source_url": "https://www.vaisala.com/en/vaisala-company"
+    },
+    {
+      "coords": [
+        0.148844,
+        0.153296,
+        0.277848
+      ],
+      "domain": "Purpose",
+      "id": "V002",
+      "source_url": "https://www.vaisala.com/en/vaisala-company"
+    },
+    {
+      "coords": [
+        0.05616,
+        0.037925,
+        0.14625
+      ],
+      "domain": "Purpose",
+      "id": "V003",
+      "source_url": "https://www.vaisala.com/en/vaisala-company"
+    },
+    {
+      "coords": [
+        0.066049,
+        0.147899,
+        -0.009085
+      ],
+      "domain": "Purpose",
+      "id": "V004",
+      "source_url": "https://www.vaisala.com/en/vaisala-company"
+    },
+    {
+      "coords": [
+        0.119081,
+        0.185981,
+        -0.305585
+      ],
+      "domain": "Customer",
+      "id": "V005",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/values"
+    },
+    {
+      "coords": [
+        0.114162,
+        0.187993,
+        -0.31193
+      ],
+      "domain": "Customer",
+      "id": "V006",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/values"
+    },
+    {
+      "coords": [
+        0.13348,
+        0.247063,
+        -0.255298
+      ],
+      "domain": "Customer",
+      "id": "V007",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.076651,
+        0.099175,
+        0.068062
+      ],
+      "domain": "Customer",
+      "id": "V008",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        -0.006541,
+        -0.020436,
+        -0.032694
+      ],
+      "domain": "Innovation",
+      "id": "V009",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/values"
+    },
+    {
+      "coords": [
+        0.087445,
+        0.1261,
+        -0.057391
+      ],
+      "domain": "Innovation",
+      "id": "V010",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/values"
+    },
+    {
+      "coords": [
+        0.047587,
+        0.087114,
+        0.029158
+      ],
+      "domain": "Innovation",
+      "id": "V011",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.049321,
+        0.075776,
+        0.039047
+      ],
+      "domain": "Innovation",
+      "id": "V012",
+      "source_url": "https://www.vaisala.com/en/vaisala-company"
+    },
+    {
+      "coords": [
+        0.247952,
+        0.376734,
+        0.095917
+      ],
+      "domain": "Innovation",
+      "id": "V013",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.287294,
+        0.437764,
+        0.000117
+      ],
+      "domain": "Innovation",
+      "id": "V014",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        -0.024155,
+        0.003655,
+        -0.027179
+      ],
+      "domain": "People",
+      "id": "V015",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/values"
+    },
+    {
+      "coords": [
+        0.046608,
+        0.028895,
+        0.084263
+      ],
+      "domain": "People",
+      "id": "V016",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/values"
+    },
+    {
+      "coords": [
+        0.000947,
+        0.040618,
+        -0.027409
+      ],
+      "domain": "People",
+      "id": "V017",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.01118,
+        -0.02942,
+        -0.012344
+      ],
+      "domain": "People",
+      "id": "V018",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.070107,
+        0.063298,
+        -0.084757
+      ],
+      "domain": "People",
+      "id": "V019",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability"
+    },
+    {
+      "coords": [
+        0.468565,
+        -0.278589,
+        -0.071496
+      ],
+      "domain": "People",
+      "id": "V020",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability"
+    },
+    {
+      "coords": [
+        0.043008,
+        -0.002135,
+        -0.047314
+      ],
+      "domain": "Integrity",
+      "id": "V021",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/values"
+    },
+    {
+      "coords": [
+        0.194106,
+        -0.091757,
+        -0.036197
+      ],
+      "domain": "Integrity",
+      "id": "V022",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/values"
+    },
+    {
+      "coords": [
+        0.580742,
+        -0.40245,
+        0.010537
+      ],
+      "domain": "Integrity",
+      "id": "V023",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/standards-and-policies"
+    },
+    {
+      "coords": [
+        0.400503,
+        -0.248223,
+        0.073972
+      ],
+      "domain": "Integrity",
+      "id": "V024",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/standards-and-policies"
+    },
+    {
+      "coords": [
+        0.029018,
+        0.021953,
+        -0.078395
+      ],
+      "domain": "Integrity",
+      "id": "V025",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/standards-and-policies"
+    },
+    {
+      "coords": [
+        0.498679,
+        -0.352609,
+        -0.021723
+      ],
+      "domain": "Integrity",
+      "id": "V026",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/standards-and-policies"
+    },
+    {
+      "coords": [
+        0.196283,
+        -0.027246,
+        0.032682
+      ],
+      "domain": "Integrity",
+      "id": "V027",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/standards-and-policies"
+    },
+    {
+      "coords": [
+        0.041611,
+        0.101737,
+        0.031345
+      ],
+      "domain": "Environment",
+      "id": "V028",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability"
+    },
+    {
+      "coords": [
+        0.048553,
+        0.018469,
+        -0.064075
+      ],
+      "domain": "Environment",
+      "id": "V029",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/sustainable-business-practices"
+    },
+    {
+      "coords": [
+        0.020466,
+        0.061054,
+        -0.078207
+      ],
+      "domain": "Environment",
+      "id": "V030",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/sustainable-business-practices"
+    },
+    {
+      "coords": [
+        -0.022147,
+        0.004563,
+        0.008936
+      ],
+      "domain": "Environment",
+      "id": "V031",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/sustainable-business-practices"
+    },
+    {
+      "coords": [
+        0.087082,
+        0.176857,
+        -0.061894
+      ],
+      "domain": "Environment",
+      "id": "V032",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability"
+    },
+    {
+      "coords": [
+        0.006103,
+        0.003507,
+        -0.035551
+      ],
+      "domain": "Environment",
+      "id": "V033",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/sustainable-business-practices"
+    },
+    {
+      "coords": [
+        0.110834,
+        0.130021,
+        0.019588
+      ],
+      "domain": "Quality",
+      "id": "V034",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.242788,
+        0.326172,
+        -0.200854
+      ],
+      "domain": "Quality",
+      "id": "V035",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/sustainable-business-practices"
+    },
+    {
+      "coords": [
+        0.126221,
+        0.249894,
+        -0.206969
+      ],
+      "domain": "Quality",
+      "id": "V036",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.08942,
+        0.163407,
+        -0.253473
+      ],
+      "domain": "Quality",
+      "id": "V037",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.039027,
+        0.058801,
+        0.149418
+      ],
+      "domain": "Growth",
+      "id": "V038",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.128263,
+        0.282981,
+        0.516464
+      ],
+      "domain": "Growth",
+      "id": "V039",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.063155,
+        0.091632,
+        -0.082675
+      ],
+      "domain": "Growth",
+      "id": "V040",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.000698,
+        0.069595,
+        -0.039063
+      ],
+      "domain": "Growth",
+      "id": "V041",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.062677,
+        0.15718,
+        -0.085333
+      ],
+      "domain": "Growth",
+      "id": "V042",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.054511,
+        0.106843,
+        -0.092156
+      ],
+      "domain": "Growth",
+      "id": "V043",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.243399,
+        -0.013888,
+        -0.014875
+      ],
+      "domain": "Growth",
+      "id": "V044",
+      "source_url": "https://www.vaisala.com/sites/default/files/documents/Vaisala-Annual-Report-2025.pdf"
+    },
+    {
+      "coords": [
+        0.149346,
+        0.275217,
+        0.500922
+      ],
+      "domain": "Society",
+      "id": "V045",
+      "source_url": "https://www.vaisala.com/en/investors/vaisala-investment/strategy-and-long-term-financial-targets"
+    },
+    {
+      "coords": [
+        0.087291,
+        0.118123,
+        0.357288
+      ],
+      "domain": "Society",
+      "id": "V046",
+      "source_url": "https://www.vaisala.com/en/vaisala-company"
+    },
+    {
+      "coords": [
+        0.09957,
+        0.236375,
+        -0.136235
+      ],
+      "domain": "Society",
+      "id": "V047",
+      "source_url": "https://www.vaisala.com/en/vaisala-company"
+    },
+    {
+      "coords": [
+        0.195489,
+        0.099771,
+        -0.215391
+      ],
+      "domain": "Governance",
+      "id": "V048",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/sustainable-business-practices"
+    },
+    {
+      "coords": [
+        0.070359,
+        0.011055,
+        0.033164
+      ],
+      "domain": "Governance",
+      "id": "V049",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/sustainable-business-practices"
+    },
+    {
+      "coords": [
+        0.296126,
+        -0.064145,
+        0.09633
+      ],
+      "domain": "Governance",
+      "id": "V050",
+      "source_url": "https://www.vaisala.com/en/vaisala-company/sustainability/standards-and-policies"
+    }
+  ]
+}

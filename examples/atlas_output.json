@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.2",
+  "generated_at": "2026-11-15T21:05:48.488057+00:00",
+  "profiles": [
+    {
+      "company_id": "FI-VAISALA",
+      "name": "Vaisala",
+      "jurisdiction": "Finland",
+      "ticker": "VAIAS",
+      "as_of": "2026-11-15",
+      "coverage": "declared-principles pilot only",
+      "synopsis": "Pilot records publicly declared organizational commitments. Behavioral verification and cross-company affinity have not been completed.",
+      "sources": [
+        "https://www.vaisala.com/en/vaisala-company/values"
+      ],
+      "geometry_status": "not_computed",
+      "hypocrisy": null,
+      "corruption": null,
+      "capture": null
+    }
+  ]
+}
